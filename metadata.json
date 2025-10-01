@@ -1,0 +1,7 @@
+{
+  "name": "AI Business Assistant: Nexus & Viral",
+  "description": "A comprehensive business assistant application with two distinct AI personas: Nexus, the professional AI assistant for memory-driven tasks, and Viral, the creative Social Media Marketing chatbot for content creation and strategy.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
